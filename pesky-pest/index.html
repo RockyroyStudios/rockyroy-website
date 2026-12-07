@@ -1,1 +1,82 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="../assets/img/favicon.png"><title>Pesky Pest: Fly Quest · Rockyroy Studios</title><style>@font-face{font-family:Baloo;src:url(../assets/fonts/Baloo2-Bold.ttf)}body{margin:0;color:#12233a;background:#eaf6ff;font:1.1rem/1.55 system-ui}header{background:#236da9;color:white}nav,main{width:min(calc(100% - 40px),850px);margin:auto}nav{padding:1.2rem 0;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}nav a{color:white}main{padding:3rem 0}h1{font:3rem/1 Baloo,system-ui}a{color:#153f6c}a:focus-visible{outline:2px solid currentColor;outline-offset:4px}.label{font-size:.85rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em}</style></head><body><header><nav aria-label="Main navigation"><a href="../">Rockyroy Studios</a><a href="../support/">Support</a></nav></header><main><p class="label">Android · In development</p><h1>Pesky Pest: Fly Quest</h1><p>Tap the fly and use power-ups to keep the chase going.</p><p><a href="../#pesky-pest">See the gameplay preview</a> or <a href="mailto:rockyroy.studios@gmail.com">contact studio support</a>.</p><p><a href="../">Back to Rockyroy Studios</a></p></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pesky Pest: Fly Quest is an arcade game in development for Android by Rockyroy Studios.">
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link rel="stylesheet" href="../assets/css/review.css">
+  <title>Pesky Pest: Fly Quest · Rockyroy Studios</title>
+  <style>
+    .game { background: var(--blue); color: white; border-bottom: 2px solid var(--ink); }
+    .game .shell {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, .85fr);
+      gap: clamp(28px, 6vw, 88px);
+      align-items: center;
+      padding-block: clamp(36px, 6vw, 76px);
+    }
+    .status {
+      margin: 0 0 14px;
+      font-size: .875rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+    h1 { font-size: clamp(2.8rem, 6.1vw, 5.5rem); }
+    h1 span { display: block; color: white; }
+    .game-copy > p:not(.status) { font-size: 1.125rem; max-width: 44ch; }
+    .game-copy > p:last-child { margin-bottom: 0; }
+    .poster {
+      margin: 0;
+      aspect-ratio: 1.18;
+      position: relative;
+      background: var(--gold);
+      border: 3px solid var(--ink);
+      box-shadow: 5px 6px 0 var(--ink);
+    }
+    .poster img { position: absolute; height: auto; }
+    .poster-logo { width: 59%; top: 6%; left: 5%; transform: rotate(-6deg); }
+    .poster-fly { width: 46%; right: 2%; bottom: 1%; }
+    .links { padding-block: 26px; display: flex; flex-wrap: wrap; gap: 12px 24px; }
+    .links a { text-underline-offset: 4px; }
+    @media (max-width: 680px) {
+      .game .shell { grid-template-columns: minmax(0, 1fr); }
+      .poster { width: min(calc(100% - 5px), 430px); }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="shell bar">
+      <a class="brand" href="../" aria-label="Rockyroy Studios home"><b>Rockyroy</b><small>STUDIOS</small></a>
+      <nav aria-label="Main navigation">
+        <a href="../#games">Games</a>
+        <a href="../support/">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="game">
+      <div class="shell">
+        <div class="game-copy">
+          <p class="status">Android · In development</p>
+          <h1>Pesky Pest: <span>Fly Quest</span></h1>
+          <p>Chase a pesky fly around the kitchen in a fast arcade game. Tap to score Slaps and keep the chase going. Miss and you lose a heart.</p>
+          <p>Use Freeze to stop the fly in its tracks or Slow-Mo to give yourself more time to land a hit.</p>
+        </div>
+        <figure class="poster" aria-hidden="true">
+          <img class="poster-logo" src="../assets/img/pesky-pest-logo.png" width="900" height="664" alt="">
+          <img class="poster-fly" src="../assets/img/fly.png" width="440" height="422" alt="">
+        </figure>
+      </div>
+    </div>
+    <nav class="shell links" aria-label="More about Pesky Pest">
+      <a href="../#pesky-pest">See the homepage preview</a>
+      <a href="../support/">Get support</a>
+    </nav>
+  </main>
+  <footer><div class="shell"><strong>Rockyroy Studios</strong></div></footer>
+</body>
+</html>
