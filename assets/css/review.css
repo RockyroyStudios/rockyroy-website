@@ -18,7 +18,7 @@ a { color: inherit; }
 .skip { position: absolute; left: 12px; top: 12px; transform: translateY(-180%); background: var(--gold); padding: 8px; }
 .skip:focus { transform: none; }
 .shell { width: min(calc(100% - 38px), 1240px); margin: auto; }
-header { background: #143b65; border-bottom: 2px solid var(--gold); color: white; }
+header { background: #205786; border-bottom: 2px solid var(--gold); color: white; }
 .intro { background: var(--blue); color: white; }
 .bar { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; white-space: nowrap; }
