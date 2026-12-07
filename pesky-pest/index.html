@@ -30,29 +30,41 @@
     .game-copy > p:last-child { margin-bottom: 0; }
     .poster {
       margin: 0;
-      aspect-ratio: 1.18;
+      aspect-ratio: 1.19;
       position: relative;
-      background: var(--ink);
+      background: #e59b22;
       border: 3px solid var(--gold);
-      box-shadow: 0 0 0 1px var(--ink), 5px 6px 0 var(--ink);
+      box-shadow: 0 0 0 1px var(--ink), 7px 8px 0 var(--ink);
     }
     .poster::before {
       content: "";
       position: absolute;
       inset: 4px;
-      border: 1px solid var(--ink);
-      background:
-        linear-gradient(125deg, #12233a12, #12233a50),
-        url(../assets/img/screen-gameplay-hud.jpg) center 65% / cover no-repeat;
+      border: 2px solid var(--ink);
+      background: #d99d3b url(../assets/img/screen-gameplay-hud.jpg) center 65% / cover no-repeat;
     }
-    .poster img { position: absolute; height: auto; filter: drop-shadow(3px 5px 0 #12233a55); }
-    .poster-logo { width: 55%; top: 5%; right: 4%; transform: rotate(5deg); }
-    .poster-fly { width: 47%; right: 10%; bottom: -4%; transform: rotate(8deg); }
+    .poster img { position: absolute; height: auto; }
+    .poster-logo {
+      width: 72%;
+      left: -5%;
+      top: 9%;
+      transform: rotate(-6deg);
+      filter: drop-shadow(2px 4px 0 #12233a28);
+    }
+    .poster-fly {
+      width: 52%;
+      right: -1%;
+      bottom: -9%;
+      transform: rotate(8deg);
+      filter: drop-shadow(5px 8px 0 #983a1f3d);
+    }
     .links { padding-block: 26px; display: flex; flex-wrap: wrap; gap: 12px 24px; }
     .links a { text-underline-offset: 4px; }
     @media (max-width: 680px) {
       .game .shell { grid-template-columns: minmax(0, 1fr); }
-      .poster { width: min(calc(100% - 5px), 430px); }
+      .poster { width: min(calc(100% - 9px), 430px); aspect-ratio: 1.5; }
+      .poster-logo { width: 67%; z-index: 1; }
+      .poster-fly { width: 50%; right: 2%; bottom: -10%; }
     }
   </style>
 </head>
