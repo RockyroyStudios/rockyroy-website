@@ -25,19 +25,29 @@
     }
     h1 { font-size: clamp(2.8rem, 6.1vw, 5.5rem); }
     h1 span { display: block; color: white; }
-    .game-copy > p:not(.status) { font-size: 1.125rem; max-width: 44ch; }
+    .game-copy > p:not(.status) { font-size: 1.125rem; max-width: 48ch; }
+    .game-copy .hook { font-weight: 700; }
     .game-copy > p:last-child { margin-bottom: 0; }
     .poster {
       margin: 0;
       aspect-ratio: 1.18;
       position: relative;
-      background: var(--gold);
-      border: 3px solid var(--ink);
-      box-shadow: 5px 6px 0 var(--ink);
+      background: var(--ink);
+      border: 3px solid var(--gold);
+      box-shadow: 0 0 0 1px var(--ink), 5px 6px 0 var(--ink);
     }
-    .poster img { position: absolute; height: auto; }
-    .poster-logo { width: 59%; top: 6%; left: 5%; transform: rotate(-6deg); }
-    .poster-fly { width: 46%; right: 2%; bottom: 1%; }
+    .poster::before {
+      content: "";
+      position: absolute;
+      inset: 4px;
+      border: 1px solid var(--ink);
+      background:
+        linear-gradient(125deg, #12233a12, #12233a50),
+        url(../assets/img/screen-gameplay-hud.jpg) center 65% / cover no-repeat;
+    }
+    .poster img { position: absolute; height: auto; filter: drop-shadow(3px 5px 0 #12233a55); }
+    .poster-logo { width: 55%; top: 5%; right: 4%; transform: rotate(5deg); }
+    .poster-fly { width: 47%; right: 10%; bottom: -4%; transform: rotate(8deg); }
     .links { padding-block: 26px; display: flex; flex-wrap: wrap; gap: 12px 24px; }
     .links a { text-underline-offset: 4px; }
     @media (max-width: 680px) {
@@ -63,8 +73,9 @@
         <div class="game-copy">
           <p class="status">Android · In development</p>
           <h1>Pesky Pest: <span>Fly Quest</span></h1>
-          <p>Chase a pesky fly around the kitchen in a fast arcade game. Tap to score Slaps and keep the chase going. Miss and you lose a heart.</p>
-          <p>Use Freeze to stop the fly in its tracks or Slow-Mo to give yourself more time to land a hit.</p>
+          <p class="hook">Three hearts. One fly with a big mouth.</p>
+          <p>Swat the fly as it darts across the kitchen table. Each hit adds to your Slap score and resets the timer. A missed swat costs you a heart, and if the timer empties, the run is over.</p>
+          <p>Use power-ups to slow the fly down or stop it cold, then try to beat your best score before it gets the last word.</p>
         </div>
         <figure class="poster" aria-hidden="true">
           <img class="poster-logo" src="../assets/img/pesky-pest-logo.png" width="900" height="664" alt="">
